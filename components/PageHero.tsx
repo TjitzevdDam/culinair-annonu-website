@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Reveal from "./Reveal";
+import { altFor } from "@/lib/imageAlt";
 
 export default function PageHero({
   eyebrow,
@@ -17,7 +18,7 @@ export default function PageHero({
       <div aria-hidden className="absolute inset-0 -z-10">
         <Image
           src={image}
-          alt=""
+          alt={altFor(image)}
           fill
           priority
           sizes="100vw"

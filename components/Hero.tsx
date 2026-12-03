@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Dict, Locale } from "@/lib/dict";
 import { pathFor } from "@/lib/dict";
+import { altFor } from "@/lib/imageAlt";
 
 export default function Hero({
   dict,
@@ -19,7 +20,7 @@ export default function Hero({
       <div className="absolute inset-0 -z-10" aria-hidden>
         <Image
           src="/images/24h-chefs.jpg"
-          alt=""
+          alt={altFor("/images/24h-chefs.jpg")}
           fill
           priority
           sizes="100vw"

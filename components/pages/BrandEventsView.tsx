@@ -5,6 +5,7 @@ import Cta from "@/components/Cta";
 import Marquee from "@/components/Marquee";
 import { ServiceJsonLd, BreadcrumbsJsonLd } from "@/components/JsonLd";
 import { type Dict, type Locale, pathFor, SITE } from "@/lib/dict";
+import { altFor } from "@/lib/imageAlt";
 
 export default function BrandEventsView({
   dict,
@@ -94,7 +95,7 @@ export default function BrandEventsView({
         <div className="absolute inset-0 -z-10 opacity-25">
           <Image
             src="/images/gm-zaal-tivoli.jpg"
-            alt=""
+            alt={altFor("/images/gm-zaal-tivoli.jpg")}
             fill
             sizes="100vw"
             className="object-cover"

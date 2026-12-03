@@ -11,7 +11,7 @@ import { OrganizationJsonLd } from "@/components/JsonLd";
 import { getDict, pathFor } from "@/lib/dict";
 
 export const metadata: Metadata = {
-  title: { absolute: "Culinair AnnoNu — High-End Brand Events Netherlands" },
+  title: { absolute: "Culinair AnnoNu | Brand Events and Private Chef Netherlands" },
   description:
     "The culinary director for brands. We produce exclusive high-end brand events from 15 to 2,000 guests — proven for Penfolds, Gault & Millau, DPG Media and Gall & Gall.",
   keywords: [

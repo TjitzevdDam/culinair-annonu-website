@@ -23,11 +23,11 @@ const SITE = "https://www.culinair-annonu.com";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: {
-    default: "Culinair AnnoNu — High-End Brand Events Nederland",
-    template: "%s — Culinair AnnoNu",
+    default: "Culinair AnnoNu | Brand Events en Private Chef",
+    template: "%s | Culinair AnnoNu",
   },
   description:
-    "De culinaire regisseur voor merken. Wij produceren exclusieve high-end brand events van 15 tot 2000 gasten — bewezen bij Penfolds, Gault & Millau, DPG Media en Gall & Gall.",
+    "Private chef aan huis of op kantoor en high-end brand events van 15 tot 2000 gasten. Voor Penfolds, Gault&Millau, DPG Media en Gall & Gall.",
   applicationName: "Culinair AnnoNu",
   authors: [{ name: "Tjitze van der Dam", url: `${SITE}/over-ons` }],
   creator: "Culinair AnnoNu B.V.",

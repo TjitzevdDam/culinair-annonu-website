@@ -3,9 +3,9 @@ import BrandEventsView from "@/components/pages/BrandEventsView";
 import { getDict } from "@/lib/dict";
 
 export const metadata: Metadata = {
-  title: "High-End Brand Events Nederland — Brand Dinners tot 2000 Gasten",
+  title: "Brand events voor merken, van 15 tot 2000 gasten",
   description:
-    "Wij produceren high-end brand events voor merken — van intieme chef's table voor 15 directieleden tot gastronomische festivals voor 2000 gasten. Concept, productie en regie onder één dak.",
+    "High-end brand events voor merken: van een chef's table voor 15 gasten tot een festival voor 2000. Concept, productie en regie onder één dak.",
   keywords: [
     "high-end brand events",
     "brand events Nederland",

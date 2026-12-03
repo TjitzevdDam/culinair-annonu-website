@@ -14,7 +14,7 @@ import { getDict } from "@/lib/dict";
 export const metadata: Metadata = {
   title: { absolute: "Culinair AnnoNu | Brand Events en Private Chef" },
   description:
-    "Brand events van 15 tot 2000 gasten en een private chef aan huis of op kantoor vanaf 6 personen. Bewezen bij Penfolds, Gault&Millau, DPG Media en Gall & Gall.",
+    "Private chef aan huis of op kantoor en brand events van 15 tot 2000 gasten. Voor Penfolds, Gault&Millau, DPG Media en Gall & Gall.",
   alternates: {
     canonical: "/",
     languages: { "nl-NL": "/", "en-GB": "/en", "x-default": "/" },
