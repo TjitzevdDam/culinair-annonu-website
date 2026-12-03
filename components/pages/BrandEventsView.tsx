@@ -67,7 +67,7 @@ export default function BrandEventsView({
             <div className="space-y-px">
               {t.formats.items.map((f, i) => (
                 <Reveal key={f.title} delay={i * 0.08}>
-                  <div className="group relative overflow-hidden border-t border-white/10 py-8 transition-colors duration-500 last:border-b">
+                  <div className="group relative overflow-hidden border-t border-ink/10 py-8 transition-colors duration-500 last:border-b">
                     <div className="grid gap-6 md:grid-cols-[1fr_2fr] md:gap-12 md:items-baseline">
                       <div>
                         <h3 className="font-display text-2xl text-cream md:text-3xl">
@@ -120,7 +120,7 @@ export default function BrandEventsView({
             </Reveal>
           </div>
 
-          <div className="mt-16 grid gap-px bg-white/[0.08] sm:grid-cols-2">
+          <div className="mt-16 grid gap-px bg-ink/[0.08] sm:grid-cols-2">
             {t.process.items.map((p, i) => (
               <Reveal key={p.n} delay={i * 0.06}>
                 <div className="group h-full bg-charcoal-light/80 p-10">

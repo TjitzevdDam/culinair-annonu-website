@@ -58,7 +58,7 @@ export default async function OrderThanksView({
           {key === "failed" && (
             <Link
               href={pathFor("bestellen", locale)}
-              className="group inline-flex items-center justify-center gap-3 rounded-full bg-gold px-8 py-4 text-[12px] font-medium uppercase tracking-[0.22em] text-charcoal transition-all duration-500 ease-soft hover:bg-gold-light"
+              className="group inline-flex items-center justify-center gap-3 rounded-full bg-gold px-8 py-4 text-[12px] font-medium uppercase tracking-[0.22em] text-white transition-all duration-500 ease-soft hover:bg-gold-light"
             >
               {t.retry}
               <span className="transition-transform duration-500 ease-soft group-hover:translate-x-1">
@@ -68,7 +68,7 @@ export default async function OrderThanksView({
           )}
           <Link
             href={pathFor("home", locale)}
-            className="group inline-flex items-center justify-center gap-3 rounded-full border border-white/15 px-8 py-4 text-[12px] uppercase tracking-[0.22em] text-cream transition-all duration-500 ease-soft hover:border-gold hover:text-gold-light"
+            className="group inline-flex items-center justify-center gap-3 rounded-full border border-ink/15 px-8 py-4 text-[12px] uppercase tracking-[0.22em] text-cream transition-all duration-500 ease-soft hover:border-gold hover:text-gold-light"
           >
             {t.home}
           </Link>

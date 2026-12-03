@@ -4,7 +4,7 @@ import { useState } from "react";
 import { REGIONS, NATIONWIDE } from "@/lib/chefpool";
 
 const inputClass =
-  "w-full bg-charcoal/60 border border-white/15 rounded-md px-4 py-3 text-cream placeholder:text-cream/35 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/40 transition-all duration-300";
+  "w-full bg-charcoal/60 border border-ink/15 rounded-md px-4 py-3 text-cream placeholder:text-cream/35 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/40 transition-all duration-300";
 
 const labelClass =
   "block text-[11px] tracking-[0.28em] uppercase text-cream/65 mb-2";
@@ -181,8 +181,8 @@ export default function ChefpoolForm() {
                 onClick={() => setRegions((prev) => toggle(prev, r))}
                 className={`rounded-full border px-4 py-2 text-sm transition-all duration-300 ${
                   on
-                    ? "border-gold bg-gold text-charcoal"
-                    : "border-white/15 text-cream/75 hover:border-gold/60 hover:text-cream"
+                    ? "border-gold bg-gold text-white"
+                    : "border-ink/15 text-cream/75 hover:border-gold/60 hover:text-cream"
                 } ${r === NATIONWIDE ? "font-medium" : ""}`}
               >
                 {r}
@@ -204,7 +204,7 @@ export default function ChefpoolForm() {
           {mailFallback && (
             <a
               href={mailFallback}
-              className="mt-3 inline-flex items-center gap-2 rounded-full border border-gold/60 px-5 py-2 text-[11px] uppercase tracking-[0.2em] text-gold-light transition-colors hover:bg-gold hover:text-charcoal"
+              className="mt-3 inline-flex items-center gap-2 rounded-full border border-gold/60 px-5 py-2 text-[11px] uppercase tracking-[0.2em] text-gold-light transition-colors hover:bg-gold hover:text-white"
             >
               Verstuur per mail →
             </a>
@@ -215,7 +215,7 @@ export default function ChefpoolForm() {
       <button
         type="submit"
         disabled={loading}
-        className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-gold px-8 py-4 text-[12px] font-medium uppercase tracking-[0.22em] text-charcoal transition-all duration-500 ease-soft hover:bg-gold-light disabled:cursor-not-allowed disabled:opacity-60"
+        className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-gold px-8 py-4 text-[12px] font-medium uppercase tracking-[0.22em] text-white transition-all duration-500 ease-soft hover:bg-gold-light disabled:cursor-not-allowed disabled:opacity-60"
       >
         {loading ? (
           <>

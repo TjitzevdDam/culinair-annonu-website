@@ -84,7 +84,7 @@ export default async function KennisArtikelPage({ params }: Props) {
       <article className="bg-charcoal py-16 md:py-24">
         <div className="mx-auto max-w-3xl px-6 md:px-10">
           <Reveal>
-            <div className="border-l-2 border-gold bg-white/[0.03] p-6 md:p-8">
+            <div className="border-l-2 border-gold bg-ink/[0.03] p-6 md:p-8">
               <p className="text-[11px] uppercase tracking-[0.32em] text-gold">Het korte antwoord</p>
               <p className="mt-4 text-lg leading-relaxed text-cream md:text-xl">{a.antwoord}</p>
             </div>
@@ -103,7 +103,7 @@ export default async function KennisArtikelPage({ params }: Props) {
 
           <section className="mt-16">
             <h2 className="font-display text-3xl leading-tight text-cream md:text-4xl">Veelgestelde vragen</h2>
-            <dl className="mt-6 divide-y divide-white/10 border-y border-white/10">
+            <dl className="mt-6 divide-y divide-ink/10 border-y border-ink/10">
               {a.faq.map((f) => (
                 <div key={f.vraag} className="py-6">
                   <dt className="font-display text-xl text-cream">{f.vraag}</dt>
@@ -116,13 +116,13 @@ export default async function KennisArtikelPage({ params }: Props) {
           <div className="mt-12 flex flex-wrap gap-4">
             <Link
               href={a.dienst.href}
-              className="inline-flex items-center gap-3 rounded-full bg-gold px-7 py-3.5 text-sm font-medium uppercase tracking-[0.18em] text-charcoal transition-colors hover:bg-gold-light"
+              className="inline-flex items-center gap-3 rounded-full bg-gold px-7 py-3.5 text-sm font-medium uppercase tracking-[0.18em] text-white transition-colors hover:bg-gold-light"
             >
               {a.dienst.label} →
             </Link>
             <Link
               href="/kennis"
-              className="inline-flex items-center gap-3 rounded-full border border-white/20 px-7 py-3.5 text-sm uppercase tracking-[0.18em] text-cream transition-colors hover:border-gold"
+              className="inline-flex items-center gap-3 rounded-full border border-ink/20 px-7 py-3.5 text-sm uppercase tracking-[0.18em] text-cream transition-colors hover:border-gold"
             >
               Alle artikelen
             </Link>

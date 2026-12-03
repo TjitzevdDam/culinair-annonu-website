@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
-import CursorGlow from "@/components/CursorGlow";
 import CookieBanner from "@/components/CookieBanner";
 
 const playfair = Playfair_Display({
@@ -98,10 +97,10 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#0E0E0E" },
-    { media: "(prefers-color-scheme: light)", color: "#0E0E0E" },
+    { media: "(prefers-color-scheme: dark)", color: "#F8F4EE" },
+    { media: "(prefers-color-scheme: light)", color: "#F8F4EE" },
   ],
-  colorScheme: "dark",
+  colorScheme: "light",
   width: "device-width",
   initialScale: 1,
 };
@@ -114,7 +113,6 @@ export default function RootLayout({
   return (
     <html lang="nl-NL" className={`${playfair.variable} ${inter.variable}`}>
       <body className="font-body bg-charcoal text-cream antialiased">
-        <CursorGlow />
         {children}
         <CookieBanner />
       </body>

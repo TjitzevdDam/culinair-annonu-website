@@ -83,7 +83,7 @@ export default function CookieBanner() {
           : "fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both",
       }}
     >
-      <div className="mx-auto flex max-w-[1100px] flex-col gap-5 rounded-sm border border-white/10 bg-charcoal-light/95 p-5 shadow-[0_20px_60px_rgba(0,0,0,0.6)] backdrop-blur-xl md:flex-row md:items-center md:gap-8 md:p-6">
+      <div className="mx-auto flex max-w-[1100px] flex-col gap-5 rounded-sm border border-ink/10 bg-charcoal-light/95 p-5 shadow-[0_20px_60px_rgba(0,0,0,0.6)] backdrop-blur-xl md:flex-row md:items-center md:gap-8 md:p-6">
         <div className="flex-1">
           <div className="flex items-center gap-2.5">
             <svg
@@ -119,14 +119,14 @@ export default function CookieBanner() {
           <button
             type="button"
             onClick={() => choose("rejected")}
-            className="rounded-full border border-white/15 px-5 py-2.5 text-xs uppercase tracking-[0.22em] text-cream/85 transition-all duration-500 ease-soft hover:border-gold/50 hover:text-gold-light"
+            className="rounded-full border border-ink/15 px-5 py-2.5 text-xs uppercase tracking-[0.22em] text-cream/85 transition-all duration-500 ease-soft hover:border-gold/50 hover:text-gold-light"
           >
             {t.reject}
           </button>
           <button
             type="button"
             onClick={() => choose("accepted")}
-            className="group inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-2.5 text-xs font-medium uppercase tracking-[0.22em] text-charcoal transition-all duration-500 ease-soft hover:bg-gold-light"
+            className="group inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-2.5 text-xs font-medium uppercase tracking-[0.22em] text-white transition-all duration-500 ease-soft hover:bg-gold-light"
           >
             {t.accept}
             <span className="transition-transform duration-500 ease-soft group-hover:translate-x-0.5">

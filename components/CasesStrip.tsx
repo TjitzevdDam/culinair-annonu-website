@@ -40,7 +40,7 @@ export default function CasesStrip({
           <Reveal delay={0.2}>
             <Link
               href={pathFor("cases", locale)}
-              className="inline-flex items-center gap-3 rounded-full border border-white/15 px-6 py-3 text-xs uppercase tracking-[0.22em] text-cream transition-all duration-500 hover:border-gold hover:text-gold-light"
+              className="inline-flex items-center gap-3 rounded-full border border-ink/15 px-6 py-3 text-xs uppercase tracking-[0.22em] text-cream transition-all duration-500 hover:border-gold hover:text-gold-light"
             >
               {t.cta}
               <span>→</span>

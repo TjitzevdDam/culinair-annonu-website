@@ -74,7 +74,7 @@ export default function ContactForm({
           <select
             name="eventType"
             defaultValue={defaultType}
-            className="w-full rounded-sm border border-white/10 bg-white/[0.02] px-4 py-3.5 text-cream outline-none transition-colors focus:border-gold/60"
+            className="w-full rounded-sm border border-ink/10 bg-ink/[0.02] px-4 py-3.5 text-cream outline-none transition-colors focus:border-gold/60"
           >
             {t.eventTypeOptions.map((opt) => (
               <option key={opt.value} value={opt.value} className="bg-charcoal">
@@ -97,7 +97,7 @@ export default function ContactForm({
           required
           rows={5}
           placeholder={t.messagePlaceholder}
-          className="w-full resize-none rounded-sm border border-white/10 bg-white/[0.02] px-4 py-3.5 text-cream placeholder:text-cream/30 outline-none transition-colors focus:border-gold/60"
+          className="w-full resize-none rounded-sm border border-ink/10 bg-ink/[0.02] px-4 py-3.5 text-cream placeholder:text-cream/30 outline-none transition-colors focus:border-gold/60"
         />
       </div>
       <div>
@@ -112,7 +112,7 @@ export default function ContactForm({
           name="source"
           required
           placeholder={t.sourcePlaceholder}
-          className="w-full rounded-sm border border-white/10 bg-white/[0.02] px-4 py-3.5 text-cream placeholder:text-cream/30 outline-none transition-colors focus:border-gold/60"
+          className="w-full rounded-sm border border-ink/10 bg-ink/[0.02] px-4 py-3.5 text-cream placeholder:text-cream/30 outline-none transition-colors focus:border-gold/60"
         />
       </div>
       {/* Honeypot tegen bots */}
@@ -130,7 +130,7 @@ export default function ContactForm({
       <button
         type="submit"
         disabled={state === "sending"}
-        className="group inline-flex items-center gap-3 rounded-full bg-gold px-8 py-4 text-sm font-medium uppercase tracking-[0.18em] text-charcoal transition-all duration-500 ease-soft hover:bg-gold-light disabled:opacity-60"
+        className="group inline-flex items-center gap-3 rounded-full bg-gold px-8 py-4 text-sm font-medium uppercase tracking-[0.18em] text-white transition-all duration-500 ease-soft hover:bg-gold-light disabled:opacity-60"
       >
         {state === "sending" ? t.sending : t.submit}
         <span className="transition-transform duration-500 group-hover:translate-x-1">
@@ -165,7 +165,7 @@ function Field({
         id={name}
         name={name}
         required={required}
-        className="w-full rounded-sm border border-white/10 bg-white/[0.02] px-4 py-3.5 text-cream outline-none transition-colors focus:border-gold/60"
+        className="w-full rounded-sm border border-ink/10 bg-ink/[0.02] px-4 py-3.5 text-cream outline-none transition-colors focus:border-gold/60"
       />
     </div>
   );

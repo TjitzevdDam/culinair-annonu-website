@@ -36,7 +36,7 @@ export default function ServicesGrid({
           </Reveal>
         </div>
 
-        <div className="mt-16 grid gap-px overflow-hidden rounded-sm border border-white/10 bg-white/[0.06] md:grid-cols-2">
+        <div className="mt-16 grid gap-px overflow-hidden rounded-sm border border-ink/10 bg-ink/[0.06] md:grid-cols-2">
           {services.map((s, i) => {
             const href = i === 0 ? brandEventsPath : i === 1 && locale === "nl" ? "/private-chef" : `${servicesPath}#${["brand-events","private-chef","proefklas","partnership"][i]}`;
             return (

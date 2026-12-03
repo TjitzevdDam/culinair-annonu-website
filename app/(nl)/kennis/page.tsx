@@ -67,7 +67,7 @@ export default function KennisIndex() {
                   <h2 className="text-[11px] uppercase tracking-[0.42em] text-gold">{cat}</h2>
                 </div>
               </Reveal>
-              <div className="mt-8 grid gap-px bg-white/[0.08] md:grid-cols-2">
+              <div className="mt-8 grid gap-px bg-ink/[0.08] md:grid-cols-2">
                 {KENNIS.filter((a) => a.categorie === cat).map((a, i) => (
                   <Reveal key={a.slug} delay={i * 0.05}>
                     <Link

@@ -55,7 +55,7 @@ export default function Footer({
   ];
 
   return (
-    <footer className="relative border-t border-white/5 bg-charcoal text-cream/70">
+    <footer className="dark-zone relative border-t border-white/5 bg-night text-pearl/70">
       <div className="absolute inset-0 bg-noise opacity-[0.03] pointer-events-none" />
       <div className="relative mx-auto max-w-[1320px] px-6 md:px-10 py-20">
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
@@ -69,10 +69,10 @@ export default function Footer({
                 className="h-16 w-16"
               />
             </Link>
-            <p className="mt-6 max-w-md font-display text-2xl leading-snug text-cream/90">
+            <p className="mt-6 max-w-md font-display text-2xl leading-snug text-pearl/90">
               {t.tagline}
             </p>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-cream/55">
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-pearl/55">
               {t.blurb}
             </p>
           </div>
@@ -86,7 +86,7 @@ export default function Footer({
                 <li key={s.href}>
                   <Link
                     href={s.href}
-                    className="text-sm text-cream/70 transition-colors hover:text-gold-light"
+                    className="text-sm text-pearl/70 transition-colors hover:text-gold-light"
                   >
                     {s.label}
                   </Link>
@@ -99,7 +99,7 @@ export default function Footer({
             <h4 className="text-[11px] uppercase tracking-[0.32em] text-gold">
               {t.addressHeading}
             </h4>
-            <p className="mt-6 text-sm leading-relaxed text-cream/70">
+            <p className="mt-6 text-sm leading-relaxed text-pearl/70">
               {t.addressVenue}
               {t.addressLines.map((line) => (
                 <span key={line}>
@@ -111,14 +111,14 @@ export default function Footer({
             <p className="mt-6 text-sm">
               <a
                 href="mailto:info@culinair-annonu.com"
-                className="text-cream/85 transition-colors hover:text-gold-light"
+                className="text-pearl/85 transition-colors hover:text-gold-light"
               >
                 info@culinair-annonu.com
               </a>
               <br />
               <a
                 href="tel:+31619150928"
-                className="text-cream/85 transition-colors hover:text-gold-light"
+                className="text-pearl/85 transition-colors hover:text-gold-light"
               >
                 +31 6 19 15 09 28
               </a>
@@ -131,7 +131,7 @@ export default function Footer({
                   target="_blank"
                   rel="noreferrer"
                   aria-label={s.label}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-cream/70 transition-all hover:border-gold hover:text-gold-light"
+                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-pearl/70 transition-all hover:border-gold hover:text-gold-light"
                 >
                   {s.icon}
                 </a>
@@ -140,7 +140,7 @@ export default function Footer({
           </div>
         </div>
 
-        <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-white/5 pt-6 text-xs text-cream/40 md:flex-row md:items-center">
+        <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-white/5 pt-6 text-xs text-pearl/40 md:flex-row md:items-center">
           <p>© {new Date().getFullYear()} Culinair AnnoNu B.V. — {t.legalSuffix}</p>
           <div className="flex items-center gap-5">
             <Link href={pathFor("privacy", locale)} className="hover:text-gold-light">

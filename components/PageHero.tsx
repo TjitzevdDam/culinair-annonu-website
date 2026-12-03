@@ -13,7 +13,7 @@ export default function PageHero({
   image?: string;
 }) {
   return (
-    <section className="relative isolate overflow-hidden pb-24 pt-44 md:pb-32 md:pt-56">
+    <section className="dark-zone relative isolate bg-night overflow-hidden pb-24 pt-44 md:pb-32 md:pt-56">
       <div aria-hidden className="absolute inset-0 -z-10">
         <Image
           src={image}
@@ -21,9 +21,9 @@ export default function PageHero({
           fill
           priority
           sizes="100vw"
-          className="object-cover hero-zoom opacity-50"
+          className="object-cover opacity-55"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-charcoal via-charcoal/70 to-charcoal" />
+        <div className="absolute inset-0 bg-gradient-to-b from-night via-night/70 to-night" />
       </div>
 
       <div className="mx-auto max-w-[1320px] px-6 md:px-10">
@@ -36,13 +36,13 @@ export default function PageHero({
           </div>
         </Reveal>
         <Reveal delay={0.1}>
-          <h1 className="mt-6 max-w-5xl font-display text-[clamp(2.4rem,6vw,5.4rem)] font-medium leading-[1.05] tracking-tightest text-cream text-balance">
+          <h1 className="mt-6 max-w-5xl font-display text-[clamp(2.4rem,6vw,5.4rem)] font-medium leading-[1.05] tracking-tightest text-pearl text-balance">
             {title}
           </h1>
         </Reveal>
         {intro && (
           <Reveal delay={0.2}>
-            <p className="mt-8 max-w-2xl text-base leading-relaxed text-cream/70 md:text-lg">
+            <p className="mt-8 max-w-2xl text-base leading-relaxed text-pearl/70 md:text-lg">
               {intro}
             </p>
           </Reveal>

@@ -44,7 +44,7 @@ export default function Cta({
         <Reveal delay={0.3}>
           <Link
             href={ctaHref}
-            className="group mt-12 inline-flex items-center gap-3 rounded-full bg-gold px-8 py-4 text-sm font-medium uppercase tracking-[0.18em] text-charcoal transition-all duration-500 ease-soft hover:bg-gold-light"
+            className="group mt-12 inline-flex items-center gap-3 rounded-full bg-gold px-8 py-4 text-sm font-medium uppercase tracking-[0.18em] text-white transition-all duration-500 ease-soft hover:bg-gold-light"
           >
             {ctaLabel}
             <span className="transition-transform duration-500 group-hover:translate-x-1">

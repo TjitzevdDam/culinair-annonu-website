@@ -105,12 +105,12 @@ export default function PrivateChefPage() {
             <span className="italic gold-gradient-text">aan uw eigen tafel.</span>
           </>
         }
-        intro="Culinair AnnoNu verzorgt ruim 200 private chef-diners per jaar. Thuis, op kantoor, op locatie, en voor bedrijven die hun klanten of medewerkers een diner aan huis geven. Wij koppelen de chef, stellen het menu samen en regelen de avond van aanvraag tot afwas."
+        intro="Voor een verjaardag thuis, een avond met vrienden of een diner met uw relaties. Een chef uit ons netwerk kookt bij u, door heel Nederland. Wij stellen het menu samen en regelen de avond van aanvraag tot afwas. Zo verzorgen wij ruim 200 private chef-diners per jaar."
         image="/images/private-chef.jpg"
       />
 
-      <section className="border-y border-white/10 bg-charcoal">
-        <div className="mx-auto grid max-w-[1320px] gap-px bg-white/[0.08] px-6 sm:grid-cols-3 md:px-10">
+      <section className="border-y border-ink/10 bg-charcoal">
+        <div className="mx-auto grid max-w-[1320px] gap-px bg-ink/[0.08] px-6 sm:grid-cols-3 md:px-10">
           {CIJFERS.map((c) => (
             <div key={c.label} className="bg-charcoal py-10 text-center">
               <div className="font-display text-5xl text-gold md:text-6xl">{c.waarde}</div>
@@ -128,12 +128,33 @@ export default function PrivateChefPage() {
               <h2 className="text-[11px] uppercase tracking-[0.42em] text-gold">Voor welke gelegenheid</h2>
             </div>
           </Reveal>
-          <div className="mt-10 grid gap-px bg-white/[0.08] sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid gap-px bg-ink/[0.08] sm:grid-cols-2 lg:grid-cols-4">
             {GELEGENHEDEN.map((g, i) => (
               <Reveal key={g.titel} delay={i * 0.06}>
                 <div className="h-full bg-charcoal p-8">
                   <h3 className="font-display text-2xl text-cream">{g.titel}</h3>
                   <p className="mt-4 text-sm leading-relaxed text-cream/65 md:text-base">{g.tekst}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-charcoal py-24 md:py-32">
+        <div className="mx-auto max-w-[1320px] px-6 md:px-10">
+          <Reveal>
+            <h2 className="font-display text-4xl leading-[1.05] tracking-tight text-cream md:text-6xl">
+              Zo <span className="italic gold-gradient-text">werkt het</span>
+            </h2>
+          </Reveal>
+          <div className="mt-14 grid gap-px bg-ink/[0.08] sm:grid-cols-2 lg:grid-cols-4">
+            {STAPPEN.map((s, i) => (
+              <Reveal key={s.n} delay={i * 0.06}>
+                <div className="h-full bg-charcoal-light/80 p-8">
+                  <div className="font-display text-4xl text-gold/50">{s.n}</div>
+                  <h3 className="mt-5 font-display text-2xl text-cream">{s.titel}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-cream/65 md:text-base">{s.tekst}</p>
                 </div>
               </Reveal>
             ))}
@@ -147,7 +168,7 @@ export default function PrivateChefPage() {
             <Reveal>
               <div className="flex items-center gap-3">
                 <span className="h-px w-10 bg-gold" />
-                <span className="text-[11px] uppercase tracking-[0.42em] text-gold">Voor bedrijven</span>
+                <span className="text-[11px] uppercase tracking-[0.42em] text-gold">Ook voor bedrijven</span>
               </div>
             </Reveal>
             <Reveal delay={0.1}>
@@ -174,32 +195,11 @@ export default function PrivateChefPage() {
         </div>
       </section>
 
-      <section className="bg-charcoal py-24 md:py-32">
-        <div className="mx-auto max-w-[1320px] px-6 md:px-10">
-          <Reveal>
-            <h2 className="font-display text-4xl leading-[1.05] tracking-tight text-cream md:text-6xl">
-              Zo <span className="italic gold-gradient-text">werkt het</span>
-            </h2>
-          </Reveal>
-          <div className="mt-14 grid gap-px bg-white/[0.08] sm:grid-cols-2 lg:grid-cols-4">
-            {STAPPEN.map((s, i) => (
-              <Reveal key={s.n} delay={i * 0.06}>
-                <div className="h-full bg-charcoal-light/80 p-8">
-                  <div className="font-display text-4xl text-gold/50">{s.n}</div>
-                  <h3 className="mt-5 font-display text-2xl text-cream">{s.titel}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-cream/65 md:text-base">{s.tekst}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="bg-charcoal pb-24 md:pb-32">
         <div className="mx-auto grid max-w-[1320px] gap-16 px-6 md:grid-cols-2 md:px-10">
           <div>
             <h2 className="font-display text-4xl leading-tight text-cream md:text-5xl">Veelgestelde vragen</h2>
-            <dl className="mt-8 divide-y divide-white/10 border-y border-white/10">
+            <dl className="mt-8 divide-y divide-ink/10 border-y border-ink/10">
               {FAQ.map((f) => (
                 <div key={f.vraag} className="py-6">
                   <dt className="font-display text-xl text-cream">{f.vraag}</dt>
@@ -213,7 +213,7 @@ export default function PrivateChefPage() {
             <ul className="mt-8 space-y-5">
               {artikelen.map((a) => (
                 <li key={a.slug}>
-                  <Link href={`/kennis/${a.slug}`} className="group block border-b border-white/10 pb-5">
+                  <Link href={`/kennis/${a.slug}`} className="group block border-b border-ink/10 pb-5">
                     <span className="font-display text-xl text-cream group-hover:text-gold-light">{a.titel}</span>
                     <span className="mt-2 block text-sm text-cream/60">{a.beschrijving}</span>
                   </Link>
@@ -230,7 +230,7 @@ export default function PrivateChefPage() {
             Vraag uw <span className="italic gold-gradient-text">private chef</span> aan
           </h2>
           <p className="mt-6 text-base leading-relaxed text-cream/70 md:text-lg">
-            Vertel ons de datum, het aantal gasten en de gelegenheid, of hoeveel diners u voor uw klanten zoekt. U krijgt binnen 24 uur een eerste reactie. Liever bellen? +31 6 19 15 09 28.
+            Vertel ons de datum, het aantal gasten en de gelegenheid. U krijgt binnen 24 uur een eerste reactie. Liever bellen? +31 6 19 15 09 28.
           </p>
           <div className="mt-12">
             <ContactForm dict={dict} locale="nl" defaultType="private-chef" />
