@@ -15,6 +15,48 @@ export type KennisArtikel = {
 
 export const KENNIS: KennisArtikel[] = [
   {
+    slug: "kerstdiner-thuis-private-chef",
+    categorie: "Private chef",
+    titel: "Een kerstdiner thuis met een private chef",
+    beschrijving:
+      "Kerst of oud en nieuw vieren met een eigen chef aan huis: wanneer u boekt, hoe de avond verloopt en waar u op let. Ook voor een zakelijk kerstdiner.",
+    datum: "2026-12-03",
+    antwoord:
+      "Met een private chef zit u met kerst gewoon aan tafel met uw familie of vrienden, terwijl de keuken draait. Boek zo vroeg mogelijk: kerstavond, beide kerstdagen en oudejaarsavond zijn de drukste avonden van het jaar. Geef bij de aanvraag het aantal gasten en de dieetwensen door, dan stellen wij een feestmenu samen en koppelen een chef uit uw regio.",
+    secties: [
+      {
+        kop: "Waarom met kerst",
+        alineas: [
+          "Wie met kerst kookt, staat meestal de halve dag in de keuken en mist een deel van de avond. Met een eigen chef is iedereen er, ook de gastheer of gastvrouw.",
+        ],
+      },
+      {
+        kop: "Op tijd boeken",
+        alineas: [
+          "De feestdagen raken het eerst vol. Vraag ook aan als u nog niet precies weet met hoeveel gasten u bent: het aantal kan later nog worden aangepast.",
+          "De dagen rond de feestdagen en de eerste weken van januari zijn rustiger. Ook dan is een diner thuis een mooie manier om het jaar af te sluiten of te beginnen.",
+        ],
+      },
+      {
+        kop: "Een zakelijk kerstdiner",
+        alineas: [
+          "Een kerstdiner voor het team of voor uw belangrijkste relaties kan bij u op kantoor of op een locatie naar keuze. Ook kunt u klanten of medewerkers een diner bij hen thuis cadeau doen, als bedankje voor het afgelopen jaar.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        vraag: "Wanneer moet ik een private chef voor kerst boeken?",
+        antwoord: "Zo vroeg mogelijk. Kerstavond, beide kerstdagen en oudejaarsavond zijn het eerst vol.",
+      },
+      {
+        vraag: "Kan het kerstmenu rekening houden met allergieën en dieetwensen?",
+        antwoord: "Ja. Wij vragen de wensen van elke gast vooraf op en verwerken die in het menu.",
+      },
+    ],
+    dienst: { label: "Vraag een private chef aan", href: "/private-chef#aanvraag" },
+  },
+  {
     slug: "private-chef-hoe-werkt-het",
     categorie: "Private chef",
     titel: "Een private chef boeken: hoe werkt het?",
