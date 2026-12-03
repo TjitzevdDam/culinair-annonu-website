@@ -6,6 +6,7 @@ import ContactForm from "@/components/ContactForm";
 import JsonLdRaw from "@/components/JsonLdRaw";
 import { BreadcrumbsJsonLd } from "@/components/JsonLd";
 import { KENNIS } from "@/lib/kennis";
+import { REGIOS } from "@/lib/regios";
 import { getDict, SITE } from "@/lib/dict";
 
 export const metadata: Metadata = {
@@ -209,6 +210,14 @@ export default function PrivateChefPage() {
             </dl>
           </div>
           <div>
+            <h2 className="font-display text-4xl leading-tight text-cream md:text-5xl">Private chef in uw regio</h2>
+            <ul className="mt-6 mb-14 flex flex-wrap gap-x-5 gap-y-2">
+              {REGIOS.map((r) => (
+                <li key={r.slug}>
+                  <Link href={`/private-chef/${r.slug}`} className="text-cream/80 underline decoration-gold/40 underline-offset-4 hover:text-gold">{r.naam}</Link>
+                </li>
+              ))}
+            </ul>
             <h2 className="font-display text-4xl leading-tight text-cream md:text-5xl">Meer weten</h2>
             <ul className="mt-8 space-y-5">
               {artikelen.map((a) => (
