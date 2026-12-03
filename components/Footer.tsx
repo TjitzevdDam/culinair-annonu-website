@@ -50,6 +50,7 @@ export default function Footer({
     { href: pathFor("cases", locale), label: dict.nav.cases },
     { href: pathFor("services", locale), label: dict.nav.services },
     { href: pathFor("about", locale), label: dict.nav.about },
+    ...(locale === "nl" ? [{ href: "/kennis", label: "Kennisbank" }, { href: "/private-chef", label: "Private Chef" }] : []),
     { href: pathFor("contact", locale), label: dict.nav.contact },
   ];
 

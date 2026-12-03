@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
 import BrandEventsLead from "@/components/BrandEventsLead";
+import PrivateChefLead from "@/components/PrivateChefLead";
 import Manifesto from "@/components/Manifesto";
 import CasesStrip from "@/components/CasesStrip";
 import ServicesGrid from "@/components/ServicesGrid";
@@ -11,9 +12,9 @@ import { OrganizationJsonLd } from "@/components/JsonLd";
 import { getDict } from "@/lib/dict";
 
 export const metadata: Metadata = {
-  title: { absolute: "Culinair AnnoNu — High-End Brand Events Nederland" },
+  title: { absolute: "Culinair AnnoNu | Brand Events en Private Chef" },
   description:
-    "De culinaire regisseur voor merken in Nederland. Wij produceren exclusieve brand events van 15 tot 2000 gasten — bewezen bij Penfolds, Gault & Millau, DPG Media en Gall & Gall.",
+    "Brand events van 15 tot 2000 gasten en een private chef aan huis of op kantoor vanaf 6 personen. Bewezen bij Penfolds, Gault&Millau, DPG Media en Gall & Gall.",
   alternates: {
     canonical: "/",
     languages: { "nl-NL": "/", "en-GB": "/en", "x-default": "/" },
@@ -29,6 +30,7 @@ export default function HomeNL() {
       <Hero dict={dict} locale="nl" />
       <Marquee />
       <BrandEventsLead dict={dict} locale="nl" />
+      <PrivateChefLead />
       <CasesStrip dict={dict} locale="nl" />
       <Manifesto dict={dict} />
       <ServicesGrid dict={dict} locale="nl" />
