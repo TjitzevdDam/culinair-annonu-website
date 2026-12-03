@@ -1,6 +1,7 @@
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import { BreadcrumbsJsonLd } from "@/components/JsonLd";
+import ContactForm from "@/components/ContactForm";
 import { type Dict, type Locale, pathFor, SITE } from "@/lib/dict";
 
 export default function ContactView({
@@ -83,6 +84,22 @@ export default function ContactView({
               </a>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      <section id="formulier" className="bg-charcoal py-20 md:py-28">
+        <div className="mx-auto max-w-3xl px-6 md:px-10">
+          <Reveal>
+            <div className="flex items-center gap-3">
+              <span className="h-px w-10 bg-gold" />
+              <span className="text-[11px] uppercase tracking-[0.42em] text-gold">
+                {locale === "nl" ? "Of via het formulier" : "Or use the form"}
+              </span>
+            </div>
+          </Reveal>
+          <div className="mt-10">
+            <ContactForm dict={dict} locale={locale} />
+          </div>
         </div>
       </section>
 

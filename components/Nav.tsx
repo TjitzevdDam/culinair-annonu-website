@@ -32,6 +32,7 @@ export default function Nav({
 
   const links = [
     { href: pathFor("brandEvents", locale), label: dict.nav.brandEvents },
+    ...(locale === "nl" ? [{ href: "https://www.tjitzevanderdam.com/koken", label: "Private Chef" }] : []),
     { href: pathFor("cases", locale), label: dict.nav.cases },
     { href: pathFor("services", locale), label: dict.nav.services },
     { href: pathFor("about", locale), label: dict.nav.about },
@@ -74,14 +75,14 @@ export default function Nav({
           />
         </Link>
 
-        <nav className="hidden items-center gap-8 lg:flex">
+        <nav className="hidden items-center gap-6 lg:flex xl:gap-8">
           {links.map((link) => {
             const active = pathname === link.href;
             return (
               <Link
                 key={link.href}
                 href={link.href}
-                className="group relative text-[13px] uppercase tracking-[0.22em] text-cream/80 transition-colors duration-300 hover:text-cream"
+                className="group relative whitespace-nowrap text-[13px] uppercase tracking-[0.22em] text-cream/80 transition-colors duration-300 hover:text-cream"
               >
                 {link.label}
                 <span

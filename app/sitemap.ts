@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { paths, type PathKey } from "@/lib/dict";
+import { KENNIS } from "@/lib/kennis";
 
 const SITE = "https://www.culinair-annonu.com";
 
@@ -47,6 +48,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
       },
     });
+  }
+  entries.push({ url: `${SITE}/kennis`, lastModified: now, changeFrequency: "weekly", priority: 0.8 });
+  for (const a of KENNIS) {
+    entries.push({ url: `${SITE}/kennis/${a.slug}`, lastModified: new Date(a.datum), changeFrequency: "monthly", priority: 0.7 });
   }
   return entries;
 }

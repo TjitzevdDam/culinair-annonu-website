@@ -74,7 +74,7 @@ export function OrganizationJsonLd() {
               name: "Private Chef",
               description:
                 "Vanaf 6 personen transformeren wij uw locatie tot exclusief restaurant. Inclusief sommelier en bediening.",
-              url: `${SITE}/diensten#private-chef`,
+              url: "https://www.tjitzevanderdam.com/koken",
             },
             {
               "@type": "Offer",

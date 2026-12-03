@@ -226,3 +226,50 @@ export async function sendChefpoolNotification(c: ChefpoolSignup): Promise<void>
     html,
   });
 }
+
+export type ContactLead = {
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone?: string;
+  company?: string;
+  eventType?: string;
+  guests?: string;
+  date?: string;
+  message: string;
+  source: string;
+  page?: string;
+  locale?: "nl" | "en";
+};
+
+/** Notificatie naar info@: een aanvraag via het contactformulier. */
+export async function sendContactNotification(l: ContactLead): Promise<void> {
+  const to = process.env.CONTACT_NOTIFICATION_EMAIL || "info@culinair-annonu.com";
+  const row = (label: string, value?: string) =>
+    value
+      ? `<tr><td style="padding:6px 16px 6px 0;color:#C4956A;vertical-align:top;white-space:nowrap;">${label}</td><td style="padding:6px 0;color:#F5F0E8;">${esc(value).replace(/\n/g, "<br/>")}</td></tr>`
+      : "";
+  const name = `${l.firstName} ${l.lastName}`.trim();
+  const html = wrap(`
+    <p style="margin:0 0 8px;font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:#C4956A;">Nieuwe aanvraag</p>
+    <h1 style="margin:0 0 24px;font-size:24px;font-weight:400;color:#FAF6F1;">${esc(name)}${l.company ? ` &middot; ${esc(l.company)}` : ""}</h1>
+    <table style="border-collapse:collapse;font-size:14px;margin:0 0 20px;">
+      ${row("Dienst", l.eventType)}
+      ${row("Gasten", l.guests)}
+      ${row("Datum", l.date)}
+      ${row("E-mail", l.email)}
+      ${row("Telefoon", l.phone)}
+      ${row("Gevonden via", l.source)}
+      ${row("Pagina", l.page)}
+    </table>
+    <p style="margin:0 0 6px;color:#C4956A;">Bericht</p>
+    <p style="margin:0;color:#F5F0E8;">${esc(l.message).replace(/\n/g, "<br/>")}</p>
+    <p style="margin:18px 0 0;font-size:12px;color:rgba(245,240,232,0.55);">Reageer binnen het uur: beantwoord deze mail, dan gaat je antwoord direct naar ${esc(l.email)}.</p>
+  `);
+  await sendViaBrevo({
+    to: { email: to, name: "Culinair AnnoNu" },
+    replyTo: { email: l.email, name },
+    subject: `Aanvraag ${l.eventType || "website"}: ${name}${l.company ? ` (${l.company})` : ""}`,
+    html,
+  });
+}

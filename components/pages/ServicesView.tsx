@@ -80,6 +80,15 @@ export default function ServicesView({
                       <span>→</span>
                     </Link>
                   )}
+                  {s.id === "private-chef" && locale === "nl" && (
+                    <Link
+                      href="https://www.tjitzevanderdam.com/koken"
+                      className="mt-10 inline-flex items-center gap-3 text-sm uppercase tracking-[0.22em] text-gold-light transition-all hover:gap-5"
+                    >
+                      Lees meer over Private Chef
+                      <span>→</span>
+                    </Link>
+                  )}
                 </div>
               </article>
             </Reveal>
