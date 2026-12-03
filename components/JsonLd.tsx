@@ -73,8 +73,8 @@ export function OrganizationJsonLd() {
               "@type": "Offer",
               name: "Private Chef",
               description:
-                "Vanaf 6 personen transformeren wij uw locatie tot exclusief restaurant. Inclusief sommelier en bediening.",
-              url: "https://www.tjitzevanderdam.com/koken",
+                "Private chef aan huis, op kantoor of op locatie, door heel Nederland. Ruim 200 diners per jaar, ook als programma voor bedrijven.",
+              url: `${SITE}/private-chef`,
             },
             {
               "@type": "Offer",

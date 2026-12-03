@@ -22,7 +22,7 @@ export default function PrivateChefLead() {
             <div className="flex items-center gap-3">
               <span className="h-px w-10 bg-gold" />
               <span className="text-[11px] uppercase tracking-[0.42em] text-gold">
-                Private Chef · van 2 tot 500 gasten
+                Private Chef · ruim 200 diners per jaar
               </span>
             </div>
           </Reveal>
@@ -34,22 +34,22 @@ export default function PrivateChefLead() {
           </Reveal>
           <Reveal delay={0.2}>
             <p className="mt-8 max-w-xl text-base leading-relaxed text-cream/70 md:text-lg">
-              Thuis, op kantoor of op locatie, door heel Nederland. Chef Tjitze van der Dam kookt een menu op maat in 4, 5 of 6 gangen, vanaf €125 per persoon, inclusief amuses, brood, bediening en opruimen.
+              Thuis, op kantoor of op locatie, door heel Nederland. Onze chefs koken een menu op maat voor uw gezelschap. Ook voor bedrijven die hun klanten of medewerkers een diner aan huis geven.
             </p>
           </Reveal>
           <Reveal delay={0.3}>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
-                href="https://www.tjitzevanderdam.com/koken#aanvraag"
+                href="/private-chef#aanvraag"
                 className="inline-flex items-center gap-3 rounded-full bg-gold px-8 py-4 text-sm font-medium uppercase tracking-[0.18em] text-charcoal transition-colors hover:bg-gold-light"
               >
                 Vraag een private chef aan →
               </Link>
               <Link
-                href="https://www.tjitzevanderdam.com/koken"
+                href="/private-chef"
                 className="inline-flex items-center gap-3 rounded-full border border-white/20 px-8 py-4 text-sm uppercase tracking-[0.18em] text-cream transition-colors hover:border-gold"
               >
-                Menu en prijzen
+                Zo werkt het
               </Link>
             </div>
           </Reveal>

@@ -14,10 +14,9 @@ const nextConfig = {
       { source: "/kookboek", destination: "/bestellen", permanent: true },
       { source: "/spijs", destination: "/bestellen", permanent: true },
 
-      // Private chef is verhuisd naar het persoonlijke domein
-      { source: "/private-chef-service", destination: "https://www.tjitzevanderdam.com/koken", permanent: true },
-      { source: "/private-chef", destination: "https://www.tjitzevanderdam.com/koken", permanent: true },
-      { source: "/prive-chef", destination: "https://www.tjitzevanderdam.com/koken", permanent: true },
+      // Private chef is een dienst van Culinair AnnoNu
+      { source: "/private-chef-service", destination: "/private-chef", permanent: true },
+      { source: "/prive-chef", destination: "/private-chef", permanent: true },
 
       { source: "/culinaire-coaching", destination: "/diensten", permanent: true },
       { source: "/coaching", destination: "/diensten", permanent: true },

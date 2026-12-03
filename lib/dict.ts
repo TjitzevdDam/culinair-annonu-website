@@ -142,7 +142,7 @@ const dictNL = {
       {
         n: "02",
         title: "Private Chef",
-        text: "Vanaf 6 personen transformeren wij uw locatie tot exclusief restaurant. Sommelier en bediening inbegrepen.",
+        text: "Ruim 200 diners per jaar, aan huis, op kantoor en voor bedrijven die hun klanten een diner aan huis geven.",
         more: "Meer",
       },
       {
@@ -252,8 +252,8 @@ const dictNL = {
         n: "02",
         title: "Private Chef",
         eyebrow: "Vanaf 6 personen",
-        text: "Wij transformeren uw locatie tot een exclusief restaurant. Chef Tjitze of een van onze private chefs komt naar u toe voor een gastronomisch meergangendiner dat nergens anders te ervaren is. Inclusief sommelier en bediening.",
-        bullets: ["Op locatie", "Meerdere gangen", "Sommelier", "Bediening"],
+        text: "Wij maken van uw huis, kantoor of locatie een restaurant voor één avond. Een chef uit ons netwerk kookt een meergangendiner op maat, door heel Nederland. Ruim 200 keer per jaar, ook als programma voor bedrijven die hun klanten of medewerkers een diner aan huis geven.",
+        bullets: ["Aan huis", "Op kantoor", "Voor bedrijven", "Door heel Nederland"],
       },
       {
         id: "proefklas",
@@ -352,6 +352,7 @@ const dictNL = {
         { value: "", label: "Selecteer een dienst..." },
         { value: "brand-event", label: "Brand Event" },
         { value: "private-chef", label: "Private Chef" },
+        { value: "private-chef-zakelijk", label: "Private chef voor klanten of medewerkers" },
         { value: "proefklas", label: "De Proefklas" },
         { value: "multi-event", label: "Multi-Event Partnership" },
         { value: "anders", label: "Anders / Weet ik nog niet" },

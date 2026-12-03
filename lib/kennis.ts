@@ -3,7 +3,7 @@
 
 export type KennisArtikel = {
   slug: string;
-  categorie: "Brand events";
+  categorie: "Private chef" | "Brand events";
   titel: string;
   beschrijving: string;
   datum: string; // ISO
@@ -14,6 +14,208 @@ export type KennisArtikel = {
 };
 
 export const KENNIS: KennisArtikel[] = [
+  {
+    slug: "private-chef-hoe-werkt-het",
+    categorie: "Private chef",
+    titel: "Een private chef boeken: hoe werkt het?",
+    beschrijving:
+      "Hoe werkt een private chef aan huis of op locatie? Van aanvraag tot schone keuken: wat de chef regelt, wat u regelt en hoe u een avond goed voorbereidt.",
+    datum: "2026-12-03",
+    antwoord:
+      "U geeft de datum, het aantal gasten, de plek en de gelegenheid door. Wij koppelen een chef uit ons netwerk aan uw avond en sturen een menuvoorstel, met de dieetwensen van uw gasten erin verwerkt. Op de avond zelf kookt de chef bij u op locatie, serveert gang voor gang en laat de keuken netjes achter. Culinair AnnoNu verzorgt zo ruim 200 private chef-diners per jaar.",
+    secties: [
+      {
+        kop: "Van aanvraag tot menu",
+        alineas: [
+          "Het begint met een paar praktische vragen: wanneer, waar, met hoeveel gasten en wat is de gelegenheid. Een verjaardag aan de keukentafel vraagt om een ander menu dan een diner voor een belangrijke klant.",
+          "Daarna volgen de dieetwensen en allergieën. Die horen er vanaf het begin bij, zodat iedereen aan tafel hetzelfde gerecht krijgt, of een volwaardig alternatief.",
+        ],
+      },
+      {
+        kop: "De juiste chef",
+        alineas: [
+          "Wij werken met een vast netwerk van professionele chefs door heel Nederland. Elke chef werkt volgens onze afspraken over kwaliteit, tijden en service. Wij kiezen de chef die past bij uw menu, uw gasten en de plek waar u woont of werkt.",
+        ],
+      },
+      {
+        kop: "Op de avond zelf",
+        alineas: [
+          "De chef komt ruim voor de eerste gang binnen, met eigen mise en place en materiaal. Uw keuken wordt een paar uur een restaurantkeuken. Gasten mogen meekijken en vragen stellen. Na het dessert ruimt de chef de keuken op.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        vraag: "Hoeveel private chef-diners verzorgt Culinair AnnoNu?",
+        antwoord: "Ruim 200 per jaar, bij mensen thuis, op kantoor en op locatie.",
+      },
+      {
+        vraag: "Waar komen de chefs?",
+        antwoord: "Door heel Nederland. Wij koppelen een chef uit de regio aan uw avond.",
+      },
+      {
+        vraag: "Hoe ver van tevoren moet ik boeken?",
+        antwoord:
+          "Voor weekenden en feestdagen liefst een paar weken vooraf. Doordeweeks lukt het vaak op kortere termijn.",
+      },
+    ],
+    dienst: { label: "Bekijk Private Chef", href: "/private-chef" },
+  },
+  {
+    slug: "private-chef-voor-klanten-en-medewerkers",
+    categorie: "Private chef",
+    titel: "Een private chef-diner als cadeau voor klanten of medewerkers",
+    beschrijving:
+      "Steeds meer bedrijven geven hun klanten of medewerkers een diner aan huis met een eigen chef. Zo werkt zo'n programma en zo houdt u het eenvoudig.",
+    datum: "2026-12-03",
+    antwoord:
+      "Een bedrijf biedt klanten of medewerkers een diner aan huis aan, met een eigen chef. Culinair AnnoNu regelt alles per gast: de planning, de chef, het menu, de dieetwensen en de afrekening. Het bedrijf houdt één aanspreekpunt en één factuur. De ontvanger krijgt een avond die hij niet snel vergeet, in zijn eigen huis.",
+    secties: [
+      {
+        kop: "Waarom een diner aan huis werkt",
+        alineas: [
+          "Een cadeau of uitnodiging voor een evenement is snel vergeten. Een chef die bij iemand thuis kookt voor zijn familie of vrienden, blijft hangen. De ontvanger kiest zelf het moment en het gezelschap, en uw bedrijf is de gastheer zonder zelf aan tafel te zitten.",
+        ],
+      },
+      {
+        kop: "Hoe een programma loopt",
+        alineas: [
+          "U spreekt met ons af voor wie het diner is, hoeveel diners er zijn en in welke periode. Wij nemen contact op met de ontvangers, plannen de avond, vragen de dieetwensen op en koppelen een chef uit de regio. Na elk diner rapporteren wij wat er is gebeurd. Zo heeft u overzicht, zonder dat uw team iets hoeft te regelen.",
+        ],
+      },
+      {
+        kop: "Uw bedrijf aan tafel",
+        alineas: [
+          "Een menukaart met uw naam, een persoonlijke kaart van de afzender of een gerecht dat bij uw bedrijf past: kleine dingen die de avond aan u verbinden.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        vraag: "Kunnen jullie diners door heel Nederland verzorgen?",
+        antwoord: "Ja. Wij werken met chefs in het hele land en plannen elk diner met een chef uit de regio.",
+      },
+      {
+        vraag: "Wie regelt het contact met de ontvangers?",
+        antwoord: "Dat doen wij, als u dat wilt. U houdt één aanspreekpunt en één factuur.",
+      },
+    ],
+    dienst: { label: "Private chef voor bedrijven", href: "/private-chef#zakelijk" },
+  },
+  {
+    slug: "prijs-private-chef",
+    categorie: "Private chef",
+    titel: "Wat bepaalt de prijs van een private chef?",
+    beschrijving:
+      "De prijs van een private chef hangt af van gasten, gangen, ingrediënten en service. Zo leest u een voorstel en weet u waar u op let.",
+    datum: "2026-12-03",
+    antwoord:
+      "De prijs van een private chef hangt vooral af van het aantal gangen, het aantal gasten, de ingrediënten en de service eromheen, zoals wijnen en bediening. Bij Culinair AnnoNu krijgt u altijd een voorstel met het totaalbedrag, voordat er iets vaststaat.",
+    secties: [
+      {
+        kop: "De grootste factoren",
+        alineas: [
+          "Aantal gangen. Een viergangenmenu vraagt een andere voorbereiding dan zes gangen met amuses.",
+          "Ingrediënten. Kreeft, kaviaar en dry aged vlees maken een groot verschil in de inkoop. Een seizoensmenu kan net zo indrukwekkend zijn.",
+          "Service. Wilt u dat iemand de wijnen kiest en schenkt, of extra bediening bij een grotere groep, dan hoort dat in de prijs.",
+          "Reisafstand. De chef komt naar u toe. Wij kiezen een chef uit de regio om dat laag te houden.",
+        ],
+      },
+      {
+        kop: "Wat er in een compleet voorstel staat",
+        alineas: [
+          "Het menu, de inkoop, de chef, eventuele bediening en wijnen, reiskosten en wat er met de dranken gebeurt. Kijk ook of servies en opruimen zijn meegenomen. Zo vergelijkt u voorstellen eerlijk met elkaar.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        vraag: "Zitten dranken bij de prijs?",
+        antwoord: "Dat spreken we vooraf af. U kunt de dranken zelf regelen of een wijnarrangement bij het menu nemen.",
+      },
+      {
+        vraag: "Is een private chef duurder dan uit eten gaan?",
+        antwoord:
+          "Per persoon kan het vergelijkbaar zijn met een goed restaurant. U krijgt er een eigen chef en een avond zonder reistijd of sluitingstijd voor terug.",
+      },
+    ],
+    dienst: { label: "Vraag een voorstel aan", href: "/private-chef#aanvraag" },
+  },
+  {
+    slug: "private-chef-op-kantoor",
+    categorie: "Private chef",
+    titel: "Een private chef op kantoor: diner voor relaties of team",
+    beschrijving:
+      "Een diner op kantoor met een eigen chef: voor relaties, een directieoverleg of het team. Wat er kan, wat er nodig is en hoe u het goed aanpakt.",
+    datum: "2026-12-03",
+    antwoord:
+      "Een private chef maakt van een vergaderruimte of bedrijfskantine een restaurant voor één avond. Het werkt goed voor relatiediners, een directieoverleg dat wat langer mag duren of een bedankje aan het team. Een pantry met stroom en water is vaak genoeg, de rest brengt de chef mee.",
+    secties: [
+      {
+        kop: "Wanneer het goed werkt",
+        alineas: [
+          "Bij een relatiediner wilt u rust aan tafel en ruimte voor een goed gesprek. In een restaurant zit u tussen andere gasten, op kantoor bepaalt u zelf het tempo.",
+        ],
+      },
+      {
+        kop: "Wat er nodig is",
+        alineas: [
+          "We bespreken vooraf hoeveel ruimte er is, hoe de tafel staat en hoe laat het gebouw dicht moet. Ontbreekt er iets in de keuken, dan neemt de chef het mee.",
+        ],
+      },
+      {
+        kop: "Groter dan een diner",
+        alineas: [
+          "Wordt het een lancering, of komen er meer dan zestig gasten, dan pakken we het op als brand event, met concept, productie en regie.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        vraag: "Kan een private chef koken in een kantoor zonder echte keuken?",
+        antwoord: "Vaak wel. Met stroom en water komt de chef een heel eind. We kijken de ruimte vooraf na.",
+      },
+    ],
+    dienst: { label: "Bekijk Private Chef", href: "/private-chef" },
+  },
+  {
+    slug: "private-dinner-of-catering",
+    categorie: "Private chef",
+    titel: "Private dinner of catering: wat past bij uw gelegenheid?",
+    beschrijving:
+      "Wanneer kiest u voor een private chef en wanneer voor catering? Het verschil in beleving, aantallen en service op een rij.",
+    datum: "2026-12-03",
+    antwoord:
+      "Kies een private dinner als u aan tafel zit en de avond om het eten en het gesprek draait. Kies catering als u veel gasten heeft die rondlopen, en het eten één onderdeel van het programma is. Het verschil zit in de manier van serveren en hoe zichtbaar de chef is.",
+    secties: [
+      {
+        kop: "Een private dinner",
+        alineas: [
+          "Een chef kookt ter plekke een meergangendiner en serveert elke gang op het moment dat hij klaar is. De chef is zichtbaar en vertelt over het eten. Dat maakt het persoonlijk.",
+        ],
+      },
+      {
+        kop: "Catering",
+        alineas: [
+          "Bij catering staat de logistiek voorop: veel gasten op tijd van eten voorzien, vaak als buffet of walking dinner. Prima voor een feest of receptie waar gasten vooral met elkaar willen praten.",
+        ],
+      },
+      {
+        kop: "Ertussenin",
+        alineas: [
+          "Een walking dinner met een chef die bij een station vertelt wat hij maakt, of een chef's table voor een kleinere groep binnen een groter event. Bij een brand event kiezen we de vorm die past bij het verhaal dat u wilt vertellen.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        vraag: "Vanaf hoeveel gasten is catering logischer?",
+        antwoord:
+          "Een vaste grens is er niet. Aan tafel met een chef werkt het best voor kleinere gezelschappen. Bij grotere groepen werken we met meerdere chefs en bediening, of met een ander format.",
+      },
+    ],
+    dienst: { label: "Bekijk Private Chef", href: "/private-chef" },
+  },
   {
     slug: "brand-event-organiseren",
     categorie: "Brand events",

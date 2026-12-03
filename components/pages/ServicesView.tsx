@@ -82,7 +82,7 @@ export default function ServicesView({
                   )}
                   {s.id === "private-chef" && locale === "nl" && (
                     <Link
-                      href="https://www.tjitzevanderdam.com/koken"
+                      href="/private-chef"
                       className="mt-10 inline-flex items-center gap-3 text-sm uppercase tracking-[0.22em] text-gold-light transition-all hover:gap-5"
                     >
                       Lees meer over Private Chef

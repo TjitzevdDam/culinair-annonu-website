@@ -49,6 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     });
   }
+  entries.push({ url: `${SITE}/private-chef`, lastModified: now, changeFrequency: "monthly", priority: 0.95 });
   entries.push({ url: `${SITE}/kennis`, lastModified: now, changeFrequency: "weekly", priority: 0.8 });
   for (const a of KENNIS) {
     entries.push({ url: `${SITE}/kennis/${a.slug}`, lastModified: new Date(a.datum), changeFrequency: "monthly", priority: 0.7 });

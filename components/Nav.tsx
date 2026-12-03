@@ -32,7 +32,7 @@ export default function Nav({
 
   const links = [
     { href: pathFor("brandEvents", locale), label: dict.nav.brandEvents },
-    ...(locale === "nl" ? [{ href: "https://www.tjitzevanderdam.com/koken", label: "Private Chef" }] : []),
+    ...(locale === "nl" ? [{ href: "/private-chef", label: "Private Chef" }] : []),
     { href: pathFor("cases", locale), label: dict.nav.cases },
     { href: pathFor("services", locale), label: dict.nav.services },
     { href: pathFor("about", locale), label: dict.nav.about },

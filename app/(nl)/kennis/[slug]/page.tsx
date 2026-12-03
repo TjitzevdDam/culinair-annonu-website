@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "article",
       title: a.titel,
       description: a.beschrijving,
-      images: ["/images/gm-galadiner.jpg"],
+      images: [(a.categorie === "Private chef" ? "/images/private-chef.jpg" : "/images/gm-galadiner.jpg")],
     },
   };
 }
@@ -40,7 +40,7 @@ export default async function KennisArtikelPage({ params }: Props) {
   if (!a) notFound();
   const url = `${SITE}/kennis/${a.slug}`;
   const verwant = KENNIS.filter((x) => x.slug !== a.slug && x.categorie === a.categorie).slice(0, 3);
-  const beeld = "/images/gm-galadiner.jpg";
+  const beeld = (a.categorie === "Private chef" ? "/images/private-chef.jpg" : "/images/gm-galadiner.jpg");
 
   return (
     <>
@@ -154,7 +154,7 @@ export default async function KennisArtikelPage({ params }: Props) {
         }
         body="Vertel ons de datum, het aantal gasten en de gelegenheid. U krijgt binnen 24 uur een eerste reactie."
         ctaLabel="Vraag het aan"
-        ctaHref="/contact#formulier"
+        ctaHref={a.categorie === "Private chef" ? "/private-chef#aanvraag" : "/contact#formulier"}
       />
     </>
   );

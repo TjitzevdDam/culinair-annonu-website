@@ -38,7 +38,7 @@ export default function ServicesGrid({
 
         <div className="mt-16 grid gap-px overflow-hidden rounded-sm border border-white/10 bg-white/[0.06] md:grid-cols-2">
           {services.map((s, i) => {
-            const href = i === 0 ? brandEventsPath : i === 1 && locale === "nl" ? "https://www.tjitzevanderdam.com/koken" : `${servicesPath}#${["brand-events","private-chef","proefklas","partnership"][i]}`;
+            const href = i === 0 ? brandEventsPath : i === 1 && locale === "nl" ? "/private-chef" : `${servicesPath}#${["brand-events","private-chef","proefklas","partnership"][i]}`;
             return (
               <Reveal key={s.n} delay={i * 0.05}>
                 <Link

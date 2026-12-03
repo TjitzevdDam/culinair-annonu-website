@@ -9,18 +9,18 @@ import { KENNIS } from "@/lib/kennis";
 import { SITE } from "@/lib/dict";
 
 export const metadata: Metadata = {
-  title: "Kennisbank: brand events organiseren",
+  title: "Kennisbank: private chef en brand events",
   description:
-    "Antwoorden op de vragen die merken ons het vaakst stellen: een brand event organiseren, een productlancering, een relatiediner en het juiste format van 15 tot 2000 gasten.",
+    "Antwoorden op de vragen die opdrachtgevers ons het vaakst stellen: een private chef boeken, een diner aan huis als cadeau voor klanten, en brand events van 15 tot 2000 gasten.",
   alternates: { canonical: "/kennis" },
   openGraph: {
     title: "Kennisbank | Culinair AnnoNu",
-    description: "Brand events: de antwoorden uit de praktijk.",
+    description: "Private chef en brand events: de antwoorden uit de praktijk.",
     images: ["/images/dinner-tafel.jpg"],
   },
 };
 
-const CATEGORIEEN = ["Brand events"] as const;
+const CATEGORIEEN = ["Private chef", "Brand events"] as const;
 
 export default function KennisIndex() {
   return (
@@ -49,7 +49,7 @@ export default function KennisIndex() {
         eyebrow="Kennisbank"
         title={
           <>
-            Brand events,{" "}
+            Private chef en brand events,{" "}
             <span className="italic gold-gradient-text">uit de praktijk.</span>
           </>
         }
