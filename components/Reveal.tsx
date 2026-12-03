@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 export default function Reveal({
   children,
   delay = 0,
-  y = 28,
+  y = 16,
   className = "",
 }: {
   children: ReactNode;
@@ -58,8 +58,7 @@ export default function Reveal({
       style={{
         opacity: shown ? 1 : 0,
         transform: shown ? "translateY(0)" : `translateY(${y}px)`,
-        transition: `opacity 900ms cubic-bezier(0.16, 1, 0.3, 1) ${delay}s, transform 900ms cubic-bezier(0.16, 1, 0.3, 1) ${delay}s`,
-        willChange: "opacity, transform",
+        transition: `opacity 700ms cubic-bezier(0.16, 1, 0.3, 1) ${delay}s, transform 700ms cubic-bezier(0.16, 1, 0.3, 1) ${delay}s`,
       }}
     >
       {children}

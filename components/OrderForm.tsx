@@ -10,7 +10,7 @@ import {
 import type { Dict, Locale } from "@/lib/dict";
 
 const inputClass =
-  "w-full bg-charcoal/60 border border-white/15 rounded-md px-4 py-3 text-cream placeholder:text-cream/35 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/40 transition-all duration-300";
+  "w-full bg-charcoal/60 border border-ink/15 rounded-md px-4 py-3 text-cream placeholder:text-cream/35 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/40 transition-all duration-300";
 
 const labelClass =
   "block text-[11px] tracking-[0.28em] uppercase text-cream/65 mb-2";
@@ -210,7 +210,7 @@ export default function OrderForm({
       </div>
 
       {/* Prijsoverzicht */}
-      <div className="border-t border-white/10 pt-6 space-y-2.5 text-sm text-cream/70">
+      <div className="border-t border-ink/10 pt-6 space-y-2.5 text-sm text-cream/70">
         <div className="flex justify-between">
           <span>
             {product.title} <span className="text-cream/45">×</span> {quantity}
@@ -238,7 +238,7 @@ export default function OrderForm({
       <button
         type="submit"
         disabled={loading}
-        className="group w-full inline-flex items-center justify-center gap-3 rounded-full bg-gold px-8 py-4 text-[12px] font-medium uppercase tracking-[0.22em] text-charcoal transition-all duration-500 ease-soft hover:bg-gold-light disabled:opacity-60 disabled:cursor-not-allowed"
+        className="group w-full inline-flex items-center justify-center gap-3 rounded-full bg-gold px-8 py-4 text-[12px] font-medium uppercase tracking-[0.22em] text-white transition-all duration-500 ease-soft hover:bg-gold-light disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {loading ? (
           <>

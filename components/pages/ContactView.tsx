@@ -61,7 +61,7 @@ export default function ContactView({
           <Reveal delay={0.3}>
             <a
               href="mailto:info@culinair-annonu.com"
-              className="group mt-12 inline-flex items-center gap-3 rounded-full bg-gold px-8 py-5 text-sm font-medium uppercase tracking-[0.18em] text-charcoal transition-all duration-500 ease-soft hover:bg-gold-light md:text-base"
+              className="group mt-12 inline-flex items-center gap-3 rounded-full bg-gold px-8 py-5 text-sm font-medium uppercase tracking-[0.18em] text-white transition-all duration-500 ease-soft hover:bg-gold-light md:text-base"
             >
               <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.75">
                 <rect x="3" y="5" width="18" height="14" rx="2" />
@@ -106,7 +106,7 @@ export default function ContactView({
       <section className="bg-charcoal-light/30 py-20 md:py-24">
         <div className="mx-auto grid max-w-[1320px] gap-6 px-6 md:grid-cols-2 md:gap-8 md:px-10">
           <Reveal>
-            <div className="h-full rounded-sm border border-white/10 bg-white/[0.02] p-8 md:p-10">
+            <div className="h-full rounded-sm border border-ink/10 bg-ink/[0.02] p-8 md:p-10">
               <h3 className="text-[11px] uppercase tracking-[0.32em] text-gold">
                 {t.addressHeading}
               </h3>
@@ -121,7 +121,7 @@ export default function ContactView({
           </Reveal>
 
           <Reveal delay={0.1}>
-            <div className="h-full rounded-sm border border-white/10 bg-white/[0.02] p-8 md:p-10">
+            <div className="h-full rounded-sm border border-ink/10 bg-ink/[0.02] p-8 md:p-10">
               <h3 className="text-[11px] uppercase tracking-[0.32em] text-gold">
                 {t.directHeading}
               </h3>

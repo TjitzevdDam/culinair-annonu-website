@@ -11,7 +11,7 @@ const clients = [
 
 export default function Marquee() {
   return (
-    <section className="relative overflow-hidden border-y border-white/5 bg-charcoal-light/40 py-10">
+    <section className="relative overflow-hidden border-y border-ink/5 bg-charcoal-light/40 py-10">
       <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-32 bg-gradient-to-r from-charcoal to-transparent" />
       <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-32 bg-gradient-to-l from-charcoal to-transparent" />
 

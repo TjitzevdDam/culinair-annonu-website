@@ -90,7 +90,7 @@ export default function ChefpoolPage() {
           </div>
 
           <Reveal delay={0.1}>
-            <div className="rounded-sm border border-white/10 bg-charcoal-light/50 p-7 backdrop-blur-md md:p-10">
+            <div className="rounded-sm border border-ink/10 bg-charcoal-light/50 p-7 backdrop-blur-md md:p-10">
               <h2 className="font-display text-3xl leading-tight text-cream md:text-4xl">
                 Meld je aan
               </h2>

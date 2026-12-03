@@ -36,7 +36,7 @@ export default function BookCallout({
             className="relative mx-auto lg:mx-0"
           >
             <Link
-              href={pathFor("bestellen", locale)}
+              href={`${pathFor("bestellen", locale)}#bestel`}
               className="block"
               aria-label={t.cta}
             >
@@ -85,8 +85,8 @@ export default function BookCallout({
             <Reveal delay={0.3}>
               <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
                 <Link
-                  href={pathFor("bestellen", locale)}
-                  className="group inline-flex items-center gap-3 rounded-full bg-gold px-8 py-4 text-[12px] font-medium uppercase tracking-[0.22em] text-charcoal transition-all duration-500 ease-soft hover:bg-gold-light"
+                  href={`${pathFor("bestellen", locale)}#bestel`}
+                  className="group inline-flex items-center gap-3 rounded-full bg-gold px-8 py-4 text-[12px] font-medium uppercase tracking-[0.22em] text-white transition-all duration-500 ease-soft hover:bg-gold-light"
                 >
                   {t.cta} — {formatPrice(spijs.price, locale)}
                   <span className="transition-transform duration-500 ease-soft group-hover:translate-x-1">

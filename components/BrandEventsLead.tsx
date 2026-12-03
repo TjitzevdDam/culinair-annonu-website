@@ -2,8 +2,6 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { motion, useScroll, useTransform } from "motion/react";
-import { useRef } from "react";
 import Reveal from "./Reveal";
 import type { Dict, Locale } from "@/lib/dict";
 import { pathFor } from "@/lib/dict";
@@ -15,22 +13,14 @@ export default function BrandEventsLead({
   dict: Dict;
   locale: Locale;
 }) {
-  const ref = useRef<HTMLElement | null>(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end start"],
-  });
-  const bgY = useTransform(scrollYProgress, [0, 1], ["-10%", "10%"]);
 
   const t = dict.brandEventsLead;
 
   return (
     <section
-      ref={ref}
       className="relative isolate overflow-hidden bg-charcoal-light py-28 md:py-40"
     >
-      <motion.div
-        style={{ y: bgY }}
+      <div
         aria-hidden
         className="absolute inset-0 -z-10 opacity-30"
       >
@@ -42,7 +32,7 @@ export default function BrandEventsLead({
           className="object-cover"
         />
         <div className="absolute inset-0 bg-charcoal-light/85" />
-      </motion.div>
+      </div>
 
       <div className="mx-auto max-w-[1320px] px-6 md:px-10">
         <div className="grid gap-16 md:grid-cols-[1fr_1.2fr] md:gap-24">
@@ -80,8 +70,8 @@ export default function BrandEventsLead({
           <div className="space-y-8">
             {t.pillars.map((p, i) => (
               <Reveal key={p.n} delay={0.15 + i * 0.1}>
-                <div className="group relative overflow-hidden rounded-sm border border-white/10 bg-charcoal/60 p-8 backdrop-blur-md transition-all duration-700 ease-soft hover:border-gold/60 hover:bg-charcoal">
-                  <div className="absolute -top-12 -right-8 font-display text-[9rem] leading-none text-white/[0.04] transition-colors duration-700 group-hover:text-gold/15">
+                <div className="group relative overflow-hidden rounded-sm border border-ink/10 bg-charcoal/60 p-8 backdrop-blur-md transition-all duration-700 ease-soft hover:border-gold/60 hover:bg-charcoal">
+                  <div className="absolute -top-12 -right-8 font-display text-[9rem] leading-none text-ink/[0.04] transition-colors duration-700 group-hover:text-gold/15">
                     {p.n}
                   </div>
                   <div className="relative">

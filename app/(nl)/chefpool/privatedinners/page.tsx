@@ -84,7 +84,7 @@ export default function ChefpoolAfsprakenPage() {
 
       <section className="bg-charcoal pb-24 md:pb-32">
         <div className="mx-auto max-w-[1320px] px-6 md:px-10">
-          <div className="grid gap-px overflow-hidden rounded-sm border border-white/10 bg-white/[0.06] sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-px overflow-hidden rounded-sm border border-ink/10 bg-ink/[0.06] sm:grid-cols-2 lg:grid-cols-3">
             {afspraken.map((a, i) => (
               <Reveal key={a.label} delay={(i % 3) * 0.06} className="h-full">
                 <div className="h-full bg-charcoal p-8 md:p-10">
@@ -117,7 +117,7 @@ export default function ChefpoolAfsprakenPage() {
             <ol className="mt-10 space-y-6">
               {stappen.map((s, i) => (
                 <Reveal key={s} delay={i * 0.05}>
-                  <li className="flex gap-5 border-t border-white/10 pt-6">
+                  <li className="flex gap-5 border-t border-ink/10 pt-6">
                     <span className="w-6 shrink-0 font-display text-2xl italic text-gold/80">
                       {i + 1}
                     </span>
@@ -132,7 +132,7 @@ export default function ChefpoolAfsprakenPage() {
 
           <div className="space-y-6">
             <Reveal delay={0.1}>
-              <div className="rounded-sm border border-white/10 bg-charcoal p-8 md:p-10">
+              <div className="rounded-sm border border-ink/10 bg-charcoal p-8 md:p-10">
                 <div className="text-[11px] uppercase tracking-[0.32em] text-gold">
                   Factuurgegevens
                 </div>
@@ -162,7 +162,7 @@ export default function ChefpoolAfsprakenPage() {
             </Reveal>
 
             <Reveal delay={0.15}>
-              <div className="rounded-sm border border-white/10 bg-charcoal p-8 md:p-10">
+              <div className="rounded-sm border border-ink/10 bg-charcoal p-8 md:p-10">
                 <div className="text-[11px] uppercase tracking-[0.32em] text-gold">
                   Zegt een gast af?
                 </div>
@@ -192,7 +192,7 @@ export default function ChefpoolAfsprakenPage() {
           </p>
           <Link
             href="/chefpool"
-            className="inline-flex w-fit items-center gap-3 rounded-full border border-gold/50 px-6 py-3 text-[11px] uppercase tracking-[0.22em] text-gold-light transition-colors hover:bg-gold hover:text-charcoal"
+            className="inline-flex w-fit items-center gap-3 rounded-full border border-gold/50 px-6 py-3 text-[11px] uppercase tracking-[0.22em] text-gold-light transition-colors hover:bg-gold hover:text-white"
           >
             Nog niet aangemeld? Naar de chefpool →
           </Link>

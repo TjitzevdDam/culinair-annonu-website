@@ -3,7 +3,7 @@ import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
 import BrandEventsLead from "@/components/BrandEventsLead";
 import PrivateChefLead from "@/components/PrivateChefLead";
-import Manifesto from "@/components/Manifesto";
+import KennisStrip from "@/components/KennisStrip";
 import CasesStrip from "@/components/CasesStrip";
 import ServicesGrid from "@/components/ServicesGrid";
 import Cta from "@/components/Cta";
@@ -29,12 +29,12 @@ export default function HomeNL() {
       <OrganizationJsonLd />
       <Hero dict={dict} locale="nl" />
       <Marquee />
-      <BrandEventsLead dict={dict} locale="nl" />
       <PrivateChefLead />
+      <BrandEventsLead dict={dict} locale="nl" />
       <CasesStrip dict={dict} locale="nl" />
-      <Manifesto dict={dict} />
       <ServicesGrid dict={dict} locale="nl" />
       <BookCallout dict={dict} locale="nl" />
+      <KennisStrip />
       <Cta
         eyebrow={c.eyebrow}
         title={

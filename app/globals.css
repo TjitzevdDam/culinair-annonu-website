@@ -4,11 +4,11 @@
 
 @layer base {
   :root {
-    --gold: #c4956a;
-    --gold-light: #d4ad84;
-    --gold-dark: #a67b52;
-    --cream: #faf6f1;
-    --charcoal: #0e0e0e;
+    --gold: #a27648;
+    --gold-light: #b88a5b;
+    --gold-dark: #83592f;
+    --cream: #1f1a15;
+    --charcoal: #f8f4ee;
   }
 
   html {
@@ -23,13 +23,13 @@
 
   body {
     background: var(--charcoal);
-    color: #f5f0e8;
+    color: var(--cream);
     font-feature-settings: "ss01", "cv11";
   }
 
   ::selection {
     background: var(--gold);
-    color: var(--charcoal);
+    color: #fff;
   }
 
   ::-webkit-scrollbar {
@@ -39,11 +39,11 @@
     background: var(--charcoal);
   }
   ::-webkit-scrollbar-thumb {
-    background: rgba(196, 149, 106, 0.3);
+    background: rgba(162, 118, 72, 0.35);
     border-radius: 5px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: rgba(196, 149, 106, 0.6);
+    background: rgba(162, 118, 72, 0.6);
   }
 }
 
@@ -52,29 +52,13 @@
     text-wrap: balance;
   }
 
+  /* Accenttekst: vaste kleur. De oude glans-animatie met background-clip
+     liet koppen flikkeren tijdens het scrollen. */
   .gold-gradient-text {
-    background: linear-gradient(
-      120deg,
-      #c4956a 0%,
-      #e8c89c 35%,
-      #c4956a 70%,
-      #a67b52 100%
-    );
-    background-size: 200% 100%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    animation: shimmer-text 8s ease-in-out infinite;
+    color: var(--gold);
   }
-
-  @keyframes shimmer-text {
-    0%,
-    100% {
-      background-position: 0% 50%;
-    }
-    50% {
-      background-position: 100% 50%;
-    }
+  .dark-zone .gold-gradient-text {
+    color: #d2ae84;
   }
 
   .grain {

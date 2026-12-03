@@ -53,10 +53,8 @@ export default function Nav({
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ease-soft ${
-        scrolled
-          ? "bg-charcoal/85 backdrop-blur-xl py-3 border-b border-white/5"
-          : "bg-transparent py-6"
+      className={`fixed inset-x-0 top-0 z-50 border-b bg-charcoal py-3 transition-shadow duration-300 ${
+        scrolled ? "border-ink/10 shadow-[0_6px_24px_-12px_rgba(31,26,21,0.25)]" : "border-transparent"
       }`}
     >
       <div className="mx-auto flex max-w-[1320px] items-center justify-between px-6 md:px-10">
@@ -100,14 +98,14 @@ export default function Nav({
             href={switchHref}
             aria-label={dict.switchTo.aria}
             hrefLang={otherLocale}
-            className="hidden h-10 w-10 items-center justify-center rounded-full border border-white/15 text-[11px] uppercase tracking-[0.18em] text-cream/80 transition-all duration-500 ease-soft hover:border-gold hover:text-gold-light lg:inline-flex"
+            className="hidden h-10 w-10 items-center justify-center rounded-full border border-ink/15 text-[11px] uppercase tracking-[0.18em] text-cream/80 transition-all duration-500 ease-soft hover:border-gold hover:text-gold-light lg:inline-flex"
           >
             {dict.switchTo.label}
           </Link>
 
           <Link
             href={pathFor("contact", locale)}
-            className="hidden rounded-full border border-gold/50 px-5 py-2.5 text-[12px] uppercase tracking-[0.22em] text-gold-light transition-all duration-500 ease-soft hover:bg-gold hover:text-charcoal hover:border-gold lg:inline-block"
+            className="hidden rounded-full border border-gold/50 px-5 py-2.5 text-[12px] uppercase tracking-[0.22em] text-gold-light transition-all duration-500 ease-soft hover:bg-gold hover:text-white hover:border-gold lg:inline-block"
           >
             {dict.nav.cta}
           </Link>
@@ -116,7 +114,7 @@ export default function Nav({
             type="button"
             aria-label="Menu"
             onClick={() => setOpen((v) => !v)}
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 lg:hidden"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-ink/10 lg:hidden"
           >
             <span
               className={`relative block h-px w-5 bg-cream transition-all ${
@@ -141,7 +139,7 @@ export default function Nav({
             transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="lg:hidden"
           >
-            <div className="mx-6 mt-4 rounded-2xl border border-white/10 bg-charcoal-light/95 p-6 backdrop-blur-xl">
+            <div className="mx-6 mt-4 rounded-2xl border border-ink/10 bg-charcoal-light/95 p-6 backdrop-blur-xl">
               <ul className="flex flex-col gap-4">
                 {links.map((link) => (
                   <li key={link.href}>
@@ -153,7 +151,7 @@ export default function Nav({
                     </Link>
                   </li>
                 ))}
-                <li className="mt-2 border-t border-white/10 pt-4">
+                <li className="mt-2 border-t border-ink/10 pt-4">
                   <Link
                     href={switchHref}
                     hrefLang={otherLocale}

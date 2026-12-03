@@ -65,7 +65,7 @@ export default function ServicesView({
                     {s.bullets.map((b) => (
                       <li
                         key={b}
-                        className="rounded-full border border-white/10 bg-white/[0.02] px-4 py-2 text-xs uppercase tracking-[0.18em] text-cream/75"
+                        className="rounded-full border border-ink/10 bg-ink/[0.02] px-4 py-2 text-xs uppercase tracking-[0.18em] text-cream/75"
                       >
                         {b}
                       </li>

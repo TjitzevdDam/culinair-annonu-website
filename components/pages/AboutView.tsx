@@ -116,7 +116,7 @@ export default function AboutView({
                 <Reveal key={m.name} delay={i * 0.1}>
                   <Wrapper
                     {...wrapperProps}
-                    className="group relative flex flex-col items-center overflow-hidden rounded-sm border border-white/10 bg-charcoal-light/40 px-8 py-12 text-center backdrop-blur-md transition-all duration-700 ease-soft hover:border-gold/50 hover:bg-charcoal-light/70 md:px-10 md:py-14"
+                    className="group relative flex flex-col items-center overflow-hidden rounded-sm border border-ink/10 bg-charcoal-light/40 px-8 py-12 text-center backdrop-blur-md transition-all duration-700 ease-soft hover:border-gold/50 hover:bg-charcoal-light/70 md:px-10 md:py-14"
                   >
                     <div className="absolute -top-32 -right-32 h-64 w-64 rounded-full bg-gold/[0.04] blur-3xl transition-opacity duration-700 group-hover:bg-gold/[0.10]" />
 
@@ -194,7 +194,7 @@ export default function AboutView({
           <div className="mt-16 grid gap-8 md:grid-cols-2">
             {t.principles.items.map((p, i) => (
               <Reveal key={p.title} delay={(i % 2) * 0.08}>
-                <div className="border-t border-white/10 pt-8">
+                <div className="border-t border-ink/10 pt-8">
                   <h3 className="font-display text-2xl text-cream md:text-3xl">
                     {p.title}
                   </h3>
