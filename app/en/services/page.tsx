@@ -3,7 +3,7 @@ import ServicesView from "@/components/pages/ServicesView";
 import { getDict } from "@/lib/dict";
 
 export const metadata: Metadata = {
-  title: "Services — Brand Events, Private Chef, De Proefklas",
+  title: "Services: brand events and private chef",
   description:
     "Brand events, private chef from 6 guests, De Proefklas Zaandam and multi-event partnerships. Four services, one director — for brands that want to charge their relations.",
   keywords: [

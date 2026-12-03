@@ -380,7 +380,7 @@ const dictNL = {
       note: "Veilig betalen via iDEAL · verzending NL",
     },
     page: {
-      metaTitle: "Bestel Spijs — het kookboek van Tjitze van der Dam",
+      metaTitle: "Spijs bestellen, kookboek van Tjitze van der Dam",
       metaDescription:
         "Bestel het kookboek Spijs. Veilig betalen via Mollie (iDEAL, creditcard en meer). Verzending door heel Nederland.",
       eyebrow: "Het kookboek",
@@ -798,7 +798,7 @@ const dictEN: typeof dictNL = {
       note: "Secure payment via iDEAL · ships to NL",
     },
     page: {
-      metaTitle: "Order Spijs — the cookbook by Tjitze van der Dam",
+      metaTitle: "Order Spijs, the cookbook by Tjitze van der Dam",
       metaDescription:
         "Order the Spijs cookbook. Secure payment via Mollie (iDEAL, credit card and more). Ships throughout the Netherlands.",
       eyebrow: "The cookbook",

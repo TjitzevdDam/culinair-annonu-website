@@ -3,7 +3,7 @@ import AboutView from "@/components/pages/AboutView";
 import { getDict } from "@/lib/dict";
 
 export const metadata: Metadata = {
-  title: "About — Tjitze van der Dam, Culinary Director",
+  title: "About: Tjitze van der Dam and team",
   description:
     "Culinair AnnoNu is led by Tjitze van der Dam. 25+ years of culinary direction. Events for thousands of guests at premium brands. Author of Spijs and Hollandse Klassiekers AnnoNu.",
   keywords: [

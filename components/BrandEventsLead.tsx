@@ -5,6 +5,7 @@ import Image from "next/image";
 import Reveal from "./Reveal";
 import type { Dict, Locale } from "@/lib/dict";
 import { pathFor } from "@/lib/dict";
+import { altFor } from "@/lib/imageAlt";
 
 export default function BrandEventsLead({
   dict,
@@ -26,7 +27,7 @@ export default function BrandEventsLead({
       >
         <Image
           src="/images/gm-zaal.jpg"
-          alt=""
+          alt={altFor("/images/gm-zaal.jpg")}
           fill
           sizes="100vw"
           className="object-cover"

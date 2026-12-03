@@ -21,8 +21,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { regio } = await params;
   const r = getRegio(regio);
   if (!r) return {};
-  const title = `Private chef ${r.naam}: kok aan huis of op kantoor`;
-  const description = `Private chef in ${r.naam} en omgeving: een chef kookt bij u thuis, op kantoor of op locatie. Menu op maat, dieetwensen per gast. Culinair AnnoNu verzorgt ruim 200 private chef-diners per jaar.`;
+  const title = `Private chef ${r.naam}: thuis of op kantoor`;
+  const description = `Private chef in ${r.naam}: een chef kookt bij u thuis, op kantoor of op locatie. Menu op maat. Ruim 200 diners per jaar door heel Nederland.`;
   return {
     title,
     description,

@@ -3,7 +3,7 @@ import CasesView from "@/components/pages/CasesView";
 import { getDict } from "@/lib/dict";
 
 export const metadata: Metadata = {
-  title: "Cases — Penfolds, Gault & Millau, DPG Media, Gall & Gall",
+  title: "Cases: Penfolds, Gault&Millau, DPG Media",
   description:
     "Bewezen bij premium merken. Bekijk onze cases: Penfolds Grange Dinner, 100Chefs by Gault & Millau, 24H Chefs, wijnmakersdiners en Gault & Millau gidslancering.",
   keywords: [

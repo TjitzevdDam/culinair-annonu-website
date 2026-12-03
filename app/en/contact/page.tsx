@@ -3,7 +3,7 @@ import ContactView from "@/components/pages/ContactView";
 import { getDict } from "@/lib/dict";
 
 export const metadata: Metadata = {
-  title: "Contact — Schedule an Introduction",
+  title: "Contact and introduction",
   description:
     "Schedule an introduction with Culinair AnnoNu. Concept proposal within 5 working days. De Proefklas Zaandam, info@culinair-annonu.com, +31 6 19 15 09 28.",
   keywords: [

@@ -10,9 +10,9 @@ import { REGIOS } from "@/lib/regios";
 import { getDict, SITE } from "@/lib/dict";
 
 export const metadata: Metadata = {
-  title: "Private chef aan huis, op kantoor of voor uw klanten",
+  title: "Private chef aan huis of op kantoor",
   description:
-    "Private chef aan huis of op locatie, door heel Nederland. Culinair AnnoNu verzorgt ruim 200 private chef-diners per jaar, ook als programma voor bedrijven die hun klanten of medewerkers een diner aan huis geven.",
+    "Een private chef bij u thuis, op kantoor of op locatie, door heel Nederland. Voor een verjaardag, vrienden of relaties. Ruim 200 diners per jaar.",
   keywords: [
     "private chef",
     "private chef aan huis",
