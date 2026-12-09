@@ -218,11 +218,20 @@ export function CasesJsonLd() {
     itemListElement: cases.map((c, i) => ({
       "@type": "ListItem",
       position: i + 1,
+      // Cases zijn portfolio-items, geen toekomstige evenementen met tickets:
+      // daarom CreativeWork in plaats van Event (voorkomt Search Console-meldingen).
       item: {
-        "@type": "Event",
+        "@type": "CreativeWork",
         name: c.name,
         description: c.description,
-        organizer: { "@id": `${SITE}/#org` },
+        url: `${SITE}/cases`,
+        genre: "Brand event",
+        creator: {
+          "@type": "Organization",
+          "@id": `${SITE}/#org`,
+          name: "Culinair AnnoNu",
+          url: SITE,
+        },
       },
     })),
   };
